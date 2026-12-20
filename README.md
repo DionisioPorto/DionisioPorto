@@ -48,6 +48,6 @@ Cursando **Engenharia da Computação** (Uninter — previsão 2028) e formado c
 
 ## Contato
 
-- **LinkedIn:** 
+- **LinkedIn:** https://www.linkedin.com/in/dion%C3%ADsio-porto1604f/
 - **E-mail:** [dionisioporto16@gmail.com](mailto:dionisioporto16@gmail.com)
 - **WhatsApp:** [+55 (41) 99749-8475](https://wa.me/5541997498475)
