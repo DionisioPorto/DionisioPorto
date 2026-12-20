@@ -33,7 +33,7 @@ Cursando **Engenharia da Computação** (Uninter — previsão 2028) e formado c
 ## Projetos e Entregas em Destaque
 
 - **Automação de Despacho Operacional (`Python` • `Playwright`):** script de automação de navegador desenvolvido para reduzir etapas manuais no despacho de corridas, economizando em média **~15 minutos por corrida despachada** ao liberar os operadores para foco em acompanhamento e exceções. *(Código interno/privado — arquitetura e fluxo demonstráveis em entrevista.)*
-- **rhyno-control / Kyros (`Web` • `Banco de Dados` • `Deploy`):** aplicação web desenvolvida para controle e gestão operacional. — *[substituir pelo link do repositório público com README ou remover esta linha se o repo estiver privado]*
+- **rhyno-control / Kyros (`Web` • `Banco de Dados` • `Deploy`):** aplicação web desenvolvida para controle e gestão operacional. 
 
 ---
 
